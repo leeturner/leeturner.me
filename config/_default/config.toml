@@ -43,7 +43,7 @@ slogan = "A random stream of thoughts and software experiments"
 description = "Senior Software Engineer at WireMock, Snyk Ambassador, hacker of code and appsec enthusiast."
 keywords = "lee, turner, lee turner, hacking, software engineering, security, coding"
 avatar = "img/avatar.jpg"
-bio = "Hi, I'm Lee. Senior Software Engineer at [WireMock](https://wiremock.io), [Snyk Ambassador](https://snyk.io/snyk-ambassadors/), hacker of code and appsec enthusiast."
+bio = "Hi, I'm Lee. Senior Software Engineer at [WireMock](https://wiremock.io), [Snyk Ambassador](https://snyk.io/snyk-connect/ambassadors/), hacker of code and appsec enthusiast."
 microblogPagerSize = 50
 
 [params.giscus]
