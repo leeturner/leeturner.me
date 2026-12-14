@@ -124,16 +124,23 @@
 			<tr>
 					<th>arrow-detekt-rules</th>
 					<th>detekt</th>
+					<th>Kotlin</th>
 			</tr>
 	</thead>
 	<tbody>
 			<tr>
 					<td>0.1.0 – 0.3.0</td>
 					<td>2.0.0-alpha.6</td>
+					<td>2.4.21</td>
+			</tr>
+			<tr>
+					<td>0.4.0</td>
+					<td>2.0.0-alpha.8</td>
+					<td>2.5.0</td>
 			</tr>
 	</tbody>
 </table>
-<p>These releases are built with Kotlin 2.4.21 for Java 17 and later, and tested against Arrow 2.2 and 2.3.</p>
+<p>Releases are built for Java 17 and later, and tested against Arrow 2.2 and 2.3.</p>
 <h2 id="rules">Rules</h2>
 <h3 id="nocatchallinraisescope"><code>NoCatchAllInRaiseScope</code></h3>
 <p>Flags <code>runCatching</code>, or a <code>catch</code> of <code>Exception</code>, <code>Throwable</code>, <code>CancellationException</code> or similar, wrapped around a call that raises into an outer Raise scope (<code>raise</code>, <code>bind</code>, <code>ensure</code>, &hellip;). The catch-all swallows Arrow&rsquo;s <code>RaiseCancellationException</code>, so the error never reaches the scope.</p>
