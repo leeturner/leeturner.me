@@ -593,3 +593,6 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* GenericTraceback */ .chroma .gt { color:#ff7b72 }
 /* GenericUnderline */ .chroma .gl { text-decoration:underline }
 /* TextWhitespace */ .chroma .w { color:#6e7681 }
+
+.prose figure.haul { max-width: 480px; }
+.prose figcaption { margin-top: 10px; font-size: 15px; color: var(--muted); }
