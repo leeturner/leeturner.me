@@ -1,0 +1,7 @@
+{{- /* Shows the latest comics haul photo set in the page's front matter (haul.image, haul.date, haul.alt). */ -}}
+{{- with .Page.Params.haul }}
+<figure class="haul">
+  <img src="{{ .image | relURL }}" alt="{{ .alt }}" loading="lazy">
+  <figcaption>This week's haul, collected {{ time.Format "2 January 2006" .date }}.</figcaption>
+</figure>
+{{- end }}
