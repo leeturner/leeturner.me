@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Static-Site on Lee Turner</title>
+		<link>https://leeturner.me/tags/static-site/</link>
+		<description>Recent content in Static-Site on Lee Turner</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="https://leeturner.me/tags/static-site/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>My static site wasn&#39;t as secure as I thought</title>
+				<link>https://leeturner.me/post/static-site-security/</link>
+				<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/post/static-site-security/</guid>
+				<description>&lt;p&gt;This December has felt a bit like the 12 days of data breaches. In the space of a fortnight, &lt;a href=&#34;https://retailtechinnovationhub.com/home/2026/12/11/customer-details-exposed-as-uk-hotel-chain-premier-inn-is-hit-by-online-security-incident&#34;&gt;Premier Inn&lt;/a&gt; and &lt;a href=&#34;https://lbc.co.uk/article/travelodge-cyber-attack-latest-data-breach-5HjdpMt_2&#34;&gt;Travelodge&lt;/a&gt; both warned guests that someone had got into their booking systems. &lt;a href=&#34;https://www.flightglobal.com/airlines/2026/12/cyberattacks-hit-five-european-airlines-raising-aviation-cybersecurity-concerns/&#34;&gt;Ryanair, Jet2 and Virgin Atlantic&lt;/a&gt; confirmed that around 575,000 passengers&amp;rsquo; details were taken through their payments provider, with Wizz Air and LOT disclosing separate incidents in the same week. The &lt;a href=&#34;https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/&#34;&gt;US Justice Department&lt;/a&gt; confirmed a breach as part of a wave of attacks on government servers, and closer to home the ICO &lt;a href=&#34;https://www.lbc.co.uk/article/hmrc-hack-8m-data-slammed-ico-tax-5HjdpmZ_2/&#34;&gt;reprimanded HMRC&lt;/a&gt; after hackers stole the details of 8.5 million people through a flaw that was left unfixed for nearly six years.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

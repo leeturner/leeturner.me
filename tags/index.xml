@@ -10,9 +10,44 @@
 		
 		
 		
-			<lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://leeturner.me/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Appsec</title>
+				<link>https://leeturner.me/tags/appsec/</link>
+				<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/appsec/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Cloudflare</title>
+				<link>https://leeturner.me/tags/cloudflare/</link>
+				<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/cloudflare/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Hugo</title>
+				<link>https://leeturner.me/tags/hugo/</link>
+				<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/hugo/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Security</title>
+				<link>https://leeturner.me/tags/security/</link>
+				<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/security/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Static-Site</title>
+				<link>https://leeturner.me/tags/static-site/</link>
+				<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/static-site/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Arrow</title>
 				<link>https://leeturner.me/tags/arrow/</link>
@@ -60,13 +95,6 @@
 				<link>https://leeturner.me/tags/tui/</link>
 				<pubDate>Sat, 21 Nov 2026 10:00:00 +0000</pubDate>
 				<guid>https://leeturner.me/tags/tui/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Appsec</title>
-				<link>https://leeturner.me/tags/appsec/</link>
-				<pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
-				<guid>https://leeturner.me/tags/appsec/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -140,13 +168,6 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Hugo</title>
-				<link>https://leeturner.me/tags/hugo/</link>
-				<pubDate>Mon, 26 Jun 2023 10:20:08 +0000</pubDate>
-				<guid>https://leeturner.me/tags/hugo/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Jsoup</title>
 				<link>https://leeturner.me/tags/jsoup/</link>
 				<pubDate>Mon, 26 Jun 2023 10:20:08 +0000</pubDate>
@@ -200,27 +221,6 @@
 				<link>https://leeturner.me/tags/spring-boot/</link>
 				<pubDate>Sat, 08 Jan 2022 10:20:08 +0000</pubDate>
 				<guid>https://leeturner.me/tags/spring-boot/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Junit</title>
-				<link>https://leeturner.me/tags/junit/</link>
-				<pubDate>Sun, 12 Sep 2021 10:20:08 +0000</pubDate>
-				<guid>https://leeturner.me/tags/junit/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Mockmvc</title>
-				<link>https://leeturner.me/tags/mockmvc/</link>
-				<pubDate>Sun, 12 Sep 2021 10:20:08 +0000</pubDate>
-				<guid>https://leeturner.me/tags/mockmvc/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Reference</title>
-				<link>https://leeturner.me/tags/reference/</link>
-				<pubDate>Sun, 12 Sep 2021 10:20:08 +0000</pubDate>
-				<guid>https://leeturner.me/tags/reference/</guid>
 				<description></description>
 			</item>
 	</channel>
