@@ -86,7 +86,7 @@ The CSP was the part that needed the most thought. Rather than leaving it wide o
 - Frames only for YouTube, giscus, and Twitter
 - `frame-ancestors 'none'` so the site can't be framed elsewhere
 
-### 3. Subresource Integrity in the repo ([PR #25](https://github.com/leeturner/leeturner.me/pull/25))
+### 3. Subresource Integrity
 
 The last piece was in the site's own code. I added Subresource Integrity to the GoatCounter script (`https://gc.zgo.at/count.v5.js`):
 
