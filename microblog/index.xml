@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 14 Dec 2026 18:03:28 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 28 Dec 2026 09:59:04 +0000</lastBuildDate>
 		
 			<atom:link href="https://leeturner.me/microblog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>2026-12-28T09-59</title>
+				<link>https://leeturner.me/microblog/2026-12-28t09-59/</link>
+				<pubDate>Mon, 28 Dec 2026 09:59:04 +0000</pubDate>
+				<guid>https://leeturner.me/microblog/2026-12-28t09-59/</guid>
+				<description>&lt;p&gt;Given hardly a day has gone by recently where some hack or data breach hasn&amp;rsquo;t been reported I thought I should take a look at my own site.  Even though it is a static site, it seems I had work to do - &lt;a href=&#34;https://leeturner.me/post/static-site-security/&#34;&gt;https://leeturner.me/post/static-site-security/&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://leeturner.me/img/mastodon/117863346609493128-1.png&#34; alt=&#34;Mozilla Observatory summary report for leeturner.me&#34;&gt;&lt;/p&gt;&lt;img src=&#34;https://leeturner.goatcounter.com/count?p=%2Frss%2Fmicroblog%2F2026-12-28t09-59%2F&amp;t=RSS%3A&amp;#43;2026-12-28T09-59&#34; width=&#34;1&#34; height=&#34;1&#34; alt=&#34;&#34;&gt;</description>
+			</item>
 			<item>
 				<title>2026-12-14T18-03</title>
 				<link>https://leeturner.me/microblog/2026-12-14t18-03/</link>
@@ -215,13 +222,6 @@
 				<pubDate>Tue, 19 Nov 2024 11:16:08 +0000</pubDate>
 				<guid>https://leeturner.me/microblog/2024-11-19t11-16/</guid>
 				<description>&lt;p&gt;NeovimConf live starts today - &lt;a href=&#34;https://neovimconf.live/&#34;&gt;https://neovimconf.live/&lt;/a&gt;  Streamed live on Twitch - &lt;a href=&#34;http://twitch.tv/theprimeagen&#34;&gt;http://twitch.tv/theprimeagen&lt;/a&gt;&lt;/p&gt;&lt;img src=&#34;https://leeturner.goatcounter.com/count?p=%2Frss%2Fmicroblog%2F2024-11-19t11-16%2F&amp;t=RSS%3A&amp;#43;2024-11-19T11%3A16&#34; width=&#34;1&#34; height=&#34;1&#34; alt=&#34;&#34;&gt;</description>
-			</item>
-			<item>
-				<title>2024-11-17T13:35</title>
-				<link>https://leeturner.me/microblog/2024-11-17t13-35/</link>
-				<pubDate>Sun, 17 Nov 2024 13:35:08 +0000</pubDate>
-				<guid>https://leeturner.me/microblog/2024-11-17t13-35/</guid>
-				<description>&lt;p&gt;It’s been a great week of live music. From Cigarettes After Sex live at the O2 to the amazing Cardinal Black at a local&#xA;venue in Brighton&lt;/p&gt;&lt;img src=&#34;https://leeturner.goatcounter.com/count?p=%2Frss%2Fmicroblog%2F2024-11-17t13-35%2F&amp;t=RSS%3A&amp;#43;2024-11-17T13%3A35&#34; width=&#34;1&#34; height=&#34;1&#34; alt=&#34;&#34;&gt;</description>
 			</item>
 	</channel>
 </rss>
