@@ -2,12 +2,62 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://leeturner.me/microblog/2026-12-28t09-59/</loc>
-    <lastmod>2026-12-28T09:59:04+00:00</lastmod>
+    <loc>https://leeturner.me/tags/ai/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/tags/auth0/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/tags/claude-code/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/tags/kotlin/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>https://leeturner.me/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/post/agent-verification/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/tags/micronaut/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/tags/playwright/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/post/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/tags/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/tags/testing/</loc>
+    <lastmod>2027-01-04T09:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url><url>
+    <loc>https://leeturner.me/microblog/2026-12-28t09-59/</loc>
     <lastmod>2026-12-28T09:59:04+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -37,22 +87,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>https://leeturner.me/post/</loc>
-    <lastmod>2026-12-25T09:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>https://leeturner.me/tags/security/</loc>
     <lastmod>2026-12-25T09:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url><url>
     <loc>https://leeturner.me/tags/static-site/</loc>
-    <lastmod>2026-12-25T09:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>https://leeturner.me/tags/</loc>
     <lastmod>2026-12-25T09:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -77,18 +117,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url><url>
-    <loc>https://leeturner.me/tags/kotlin/</loc>
-    <lastmod>2026-11-23T10:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
     <loc>https://leeturner.me/tags/static-analysis/</loc>
     <lastmod>2026-11-23T10:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>https://leeturner.me/tags/micronaut/</loc>
-    <lastmod>2026-11-21T10:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url><url>
@@ -108,11 +138,6 @@
     <priority>0.5</priority>
   </url><url>
     <loc>https://leeturner.me/tags/java/</loc>
-    <lastmod>2026-11-20T10:00:00+00:00</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url><url>
-    <loc>https://leeturner.me/tags/testing/</loc>
     <lastmod>2026-11-20T10:00:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>

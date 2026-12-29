@@ -10,9 +10,58 @@
 		
 		
 		
-			<lastBuildDate>Fri, 25 Dec 2026 09:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 04 Jan 2027 09:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://leeturner.me/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ai</title>
+				<link>https://leeturner.me/tags/ai/</link>
+				<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/ai/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Auth0</title>
+				<link>https://leeturner.me/tags/auth0/</link>
+				<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/auth0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Claude-Code</title>
+				<link>https://leeturner.me/tags/claude-code/</link>
+				<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/claude-code/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Kotlin</title>
+				<link>https://leeturner.me/tags/kotlin/</link>
+				<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/kotlin/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Micronaut</title>
+				<link>https://leeturner.me/tags/micronaut/</link>
+				<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/micronaut/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Playwright</title>
+				<link>https://leeturner.me/tags/playwright/</link>
+				<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/playwright/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Testing</title>
+				<link>https://leeturner.me/tags/testing/</link>
+				<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/tags/testing/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Appsec</title>
 				<link>https://leeturner.me/tags/appsec/</link>
@@ -63,24 +112,10 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Kotlin</title>
-				<link>https://leeturner.me/tags/kotlin/</link>
-				<pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
-				<guid>https://leeturner.me/tags/kotlin/</guid>
-				<description></description>
-			</item>
-			<item>
 				<title>Static-Analysis</title>
 				<link>https://leeturner.me/tags/static-analysis/</link>
 				<pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
 				<guid>https://leeturner.me/tags/static-analysis/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Micronaut</title>
-				<link>https://leeturner.me/tags/micronaut/</link>
-				<pubDate>Sat, 21 Nov 2026 10:00:00 +0000</pubDate>
-				<guid>https://leeturner.me/tags/micronaut/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -102,13 +137,6 @@
 				<link>https://leeturner.me/tags/java/</link>
 				<pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
 				<guid>https://leeturner.me/tags/java/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Testing</title>
-				<link>https://leeturner.me/tags/testing/</link>
-				<pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
-				<guid>https://leeturner.me/tags/testing/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -193,34 +221,6 @@
 				<link>https://leeturner.me/tags/maven/</link>
 				<pubDate>Sat, 08 Jan 2022 10:20:08 +0000</pubDate>
 				<guid>https://leeturner.me/tags/maven/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Mvn</title>
-				<link>https://leeturner.me/tags/mvn/</link>
-				<pubDate>Sat, 08 Jan 2022 10:20:08 +0000</pubDate>
-				<guid>https://leeturner.me/tags/mvn/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Snyk</title>
-				<link>https://leeturner.me/tags/snyk/</link>
-				<pubDate>Sat, 08 Jan 2022 10:20:08 +0000</pubDate>
-				<guid>https://leeturner.me/tags/snyk/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Spring</title>
-				<link>https://leeturner.me/tags/spring/</link>
-				<pubDate>Sat, 08 Jan 2022 10:20:08 +0000</pubDate>
-				<guid>https://leeturner.me/tags/spring/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Spring Boot</title>
-				<link>https://leeturner.me/tags/spring-boot/</link>
-				<pubDate>Sat, 08 Jan 2022 10:20:08 +0000</pubDate>
-				<guid>https://leeturner.me/tags/spring-boot/</guid>
 				<description></description>
 			</item>
 	</channel>

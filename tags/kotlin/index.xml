@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Mon, 04 Jan 2027 09:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="https://leeturner.me/tags/kotlin/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Letting a coding agent test a Micronaut app that uses Auth0</title>
+				<link>https://leeturner.me/post/agent-verification/</link>
+				<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+				<guid>https://leeturner.me/post/agent-verification/</guid>
+				<description>&lt;p&gt;If you have spent any time on X recently you will have seen the lists. The people who build Claude Code have been sharing how they get the most out of it, and one tip keeps coming up near the top: &lt;a href=&#34;https://www.infoq.com/news/2026/01/claude-code-creator-workflow&#34;&gt;give the agent a way to verify its own work&lt;/a&gt;. If it can run the thing it just changed and see the result, the quality of what it hands back goes up a lot.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>arrow-detekt-rules - Catching Arrow Mistakes with detekt</title>
 				<link>https://leeturner.me/post/arrow-detekt-rules/</link>
