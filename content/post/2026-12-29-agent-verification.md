@@ -2,8 +2,7 @@
 title: "Letting a coding agent test a Micronaut app that uses Auth0"
 subTitle: How I let an agent run a Micronaut app, sign in as several users and put screenshots on the PR, without Auth0 getting in the way
 description: How I set up a Micronaut app so a coding agent can start it, sign in as several fake users through a mock OIDC server, check a change in a real browser and attach screenshots to the pull request
-date: 2027-01-04T09:00:00Z
-publishDate: 2026-12-29T12:00:00Z # lets Hugo publish it before the date shown on the post
+date: 2026-12-29T12:00:00Z
 slug: agent-verification
 layout: post
 author: Lee Turner
